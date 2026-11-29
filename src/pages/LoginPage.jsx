@@ -9,7 +9,6 @@ export default function LoginPage() {
   const [form, setForm] = useState({ username: '', password: '' });
   const [errors, setErrors] = useState({});
 
-  // If the user is already authenticated, show a message and a logout button
   if (isAuthenticated) {
     return (
       <section>

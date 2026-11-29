@@ -2,11 +2,10 @@ import { createContext, useContext, useState } from 'react';
 
 const AuthContext = createContext(null);
 
-// Demo account (no backend): username "demo", password "password123"
 const USERS = [{ username: 'demo', password: 'password123', name: 'Demo User' }];
 
 export function AuthProvider({ children }) {
-  // Read the saved user once so login survives a page refresh
+
   const [user, setUser] = useState(() => {
     try {
       return JSON.parse(localStorage.getItem('user'));
